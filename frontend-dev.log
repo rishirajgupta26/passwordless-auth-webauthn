@@ -1,0 +1,11 @@
+
+> passwordless-auth-frontend@1.0.0 dev
+> vite --host
+
+Port 5173 is in use, trying another one...
+
+  VITE v5.4.21  ready in 149 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: http://192.168.1.7:5174/
+  ➜  press h + enter to show help
